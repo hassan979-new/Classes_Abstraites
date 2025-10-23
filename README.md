@@ -83,9 +83,9 @@ Classe FileSystem :
 ## 🖥️ Example Execution
 
 ### Gestion des employés et salaires : 
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/ce354084-f153-47ca-b011-80a57cf7f906" />
 ### Système de fichiers hiérarchique :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/e06748a4-917e-4ed6-a529-4caf1c306a49" />
 ## 💡 Concepts Practiced
 
 - L’utilisation de classes abstraites pour modéliser des comportements génériques
