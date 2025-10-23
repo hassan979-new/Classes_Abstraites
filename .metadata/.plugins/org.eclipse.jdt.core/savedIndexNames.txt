@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\HP\Desktop\exercice\ClassesAbstraites\.metadata\.plugins\org.eclipse.jdt.core
+2796836207.index
+2290823999.index
+1865797976.index
